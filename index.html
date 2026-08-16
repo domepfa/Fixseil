@@ -63,7 +63,7 @@
   .hero::before{
     content:'';
     position:absolute; inset:0;
-    background-image: url('hochtour-hero.jpg');
+    background-image: url('IMG_20260811_073051812_HDR.jpg');
     background-size: 115%;
     background-position: center 55%;
     filter: brightness(1.15) contrast(1.05);
@@ -377,11 +377,9 @@ const DIFF = {
   'S-':  {label:'Schwierig −', color:'var(--d-S)', desc:'Kletterstellen bis IV−, steile Eis-/Firnflanken über 45°.'},
   'S':   {label:'Schwierig', color:'var(--d-S)', desc:'Kletterstellen bis IV, anhaltend schwierige Kletterei kombiniert mit Eis.'},
   'S+':  {label:'Schwierig +', color:'var(--d-S)', desc:'Kletterstellen bis IV+, hohe konditionelle und technische Anforderungen.'},
-  'SS-': {label:'Sehr schwierig −', color:'var(--d-SS)', desc:'Kletterstellen bis V−, sehr steile Eis- und Felspassagen.'},
-  'SS':  {label:'Sehr schwierig', color:'var(--d-SS)', desc:'Kletterstellen bis V, äusserst anspruchsvolle, lange Touren.'},
-  'SS+': {label:'Sehr schwierig +', color:'var(--d-SS)', desc:'Kletterstellen bis V+, extrem ausgesetzt und anhaltend schwierig.'}
+  'SS':  {label:'Sehr schwierig', color:'var(--d-SS)', desc:'Kletterstellen bis V, äusserst anspruchsvolle, lange und ausgesetzte Touren.'}
 };
-const DIFF_ORDER = ['L','WS-','WS','WS+','ZS-','ZS','ZS+','S-','S','S+','SS-','SS','SS+'];
+const DIFF_ORDER = ['L','WS-','WS','WS+','ZS-','ZS','ZS+','S-','S','S+','SS'];
 
 /* Kletterschwierigkeit in französischen Graden, für Felspassagen auf der Tour */
 const CLIMB_ORDER = ['1','2a-','2a','2a+','2b-','2b','2b+','2c-','2c','2c+',
